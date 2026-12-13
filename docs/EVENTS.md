@@ -15,6 +15,7 @@ The splitter emits enough detail to rebuild payouts without reading storage.
 - Use `Distribution` for transaction-level counts.
 - Treat `DustSwept` as part of the final recipient payout.
 - `ShareUpdated` is emitted before `RecipientsConfigured` during single-share edits.
+- Batch by transaction hash when a split has many recipients.
 
 ## Field guide
 
